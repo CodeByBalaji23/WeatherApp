@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="hint_city">Enter city</string>
+    <string name="action_search">Search</string>
+    <string name="label_temp">Temperature</string>
+    <string name="label_feels_like">Feels like</string>
+    <string name="label_humidity">Humidity</string>
+    <string name="label_wind">Wind</string>
+</resources>
